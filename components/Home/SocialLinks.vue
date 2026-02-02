@@ -25,9 +25,9 @@
 <script lang="ts" setup>
 const links = [
   {
-    name: "Twitter",
-    url: "https://twitter.com/fayazara",
-    icon: "mdi:twitter",
+    name: "Linkedin",
+    url: "https://www.linkedin.com/in/fayaz-aralikatti/",
+    icon: "mdi:linkedin",
   },
   {
     name: "GitHub",
@@ -35,14 +35,9 @@ const links = [
     icon: "mdi:github",
   },
   {
-    name: "Linkedin",
-    url: "https://www.linkedin.com/in/fayaz-aralikatti/",
-    icon: "mdi:linkedin",
-  },
-  {
-    name: "Telegram",
+    name: "Instagram",
     url: "https://t.me/fayazara",
-    icon: "mdi:telegram",
+    icon: "mdi:instagram",
   },
 ];
 </script>

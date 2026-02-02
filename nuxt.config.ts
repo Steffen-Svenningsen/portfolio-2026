@@ -33,7 +33,7 @@ export default defineNuxtConfig({
   googleFonts: {
     display: "swap",
     families: {
-      Inter: [400, 500, 600, 700, 800, 900],
+      "Inter Tight": [400, 500, 600, 700, 800, 900],
     },
   },
 });

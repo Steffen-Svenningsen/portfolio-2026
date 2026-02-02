@@ -48,21 +48,20 @@ const items = [
     path: "/projects",
     icon: "solar:folder-with-files-outline",
   },
-  {
-    name: "Articles",
-    path: "/articles",
-    icon: "solar:document-add-outline",
-  },
-  { name: "Lab", path: "/lab", icon: "heroicons:beaker" },
-  {
-    name: "What's in my bag?",
-    path: "/whats-in-my-bag",
-    icon: "solar:backpack-outline",
-  },
+  // {
+  //   name: "Articles",
+  //   path: "/articles",
+  //   icon: "solar:document-add-outline",
+  // },
   {
     name: "Bookmarks",
     path: "/bookmarks",
     icon: "solar:bookmark-linear",
   },
+  {
+    name: "About",
+    path: "/about",
+    icon: "solar:user-circle-outline",
+  }
 ];
 </script>

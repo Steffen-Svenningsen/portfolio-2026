@@ -18,7 +18,7 @@ module.exports = {
     },
     fontFamily: {
       sans: [
-        "Inter",
+        "Inter Tight",
         "Avenir Next",
         "Roboto",
         "-apple-system",
